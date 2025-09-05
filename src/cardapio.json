@@ -1,0 +1,1162 @@
+[
+  {
+    "id": 1,
+    "nome": "Água Tônica",
+    "preco": 7.9
+  },
+  {
+    "id": 2,
+    "nome": "Água Tônica Zero",
+    "preco": 7.9
+  },
+  {
+    "id": 3,
+    "nome": "Baldinho Becks",
+    "preco": 86.0
+  },
+  {
+    "id": 4,
+    "nome": "Baldinho Budweiser",
+    "preco": 79.0
+  },
+  {
+    "id": 5,
+    "nome": "Baldinho Corona",
+    "preco": 86.0
+  },
+  {
+    "id": 6,
+    "nome": "Baldinho Heineken Shot",
+    "preco": 74.0
+  },
+  {
+    "id": 7,
+    "nome": "Baldinho Spaten",
+    "preco": 74.0
+  },
+  {
+    "id": 8,
+    "nome": "Baldinho Stella Artois",
+    "preco": 86.0
+  },
+  {
+    "id": 9,
+    "nome": "Baldinho Stella Pure Gold",
+    "preco": 86.0
+  },
+  {
+    "id": 10,
+    "nome": "Becks Long Neck",
+    "preco": 14.9
+  },
+  {
+    "id": 11,
+    "nome": "Budweiser 600ml",
+    "preco": 26.9
+  },
+  {
+    "id": 12,
+    "nome": "Budweiser Long Neck",
+    "preco": 13.9
+  },
+  {
+    "id": 13,
+    "nome": "Chopp Brahma 340ml",
+    "preco": 14.9
+  },
+  {
+    "id": 14,
+    "nome": "Corona Long Neck",
+    "preco": 14.9
+  },
+  {
+    "id": 15,
+    "nome": "H2O",
+    "preco": 8.9
+  },
+  {
+    "id": 16,
+    "nome": "Heineken Shot",
+    "preco": 12.9
+  },
+  {
+    "id": 17,
+    "nome": "Heineken Zero Long Neck",
+    "preco": 13.9
+  },
+  {
+    "id": 18,
+    "nome": "Midway IPA Long Neck",
+    "preco": 15.9
+  },
+  {
+    "id": 19,
+    "nome": "Original 600ml",
+    "preco": 26.9
+  },
+  {
+    "id": 20,
+    "nome": "Patagonia IPA Long Neck",
+    "preco": 15.9
+  },
+  {
+    "id": 21,
+    "nome": "Patagonia Pilsener Long Neck",
+    "preco": 15.9
+  },
+  {
+    "id": 22,
+    "nome": "Red Bull",
+    "preco": 17.0
+  },
+  {
+    "id": 23,
+    "nome": "Refrigerante",
+    "preco": 8.0
+  },
+  {
+    "id": 24,
+    "nome": "Skol Beats Long Neck",
+    "preco": 17.9
+  },
+  {
+    "id": 25,
+    "nome": "Spaten 600ml",
+    "preco": 26.9
+  },
+  {
+    "id": 26,
+    "nome": "Stella Artois 600ml",
+    "preco": 26.9
+  },
+  {
+    "id": 27,
+    "nome": "Stella Artois Long Neck",
+    "preco": 14.9
+  },
+  {
+    "id": 28,
+    "nome": "Stella Pure Gold Long Neck",
+    "preco": 14.9
+  },
+  {
+    "id": 29,
+    "nome": "Água Com Gás",
+    "preco": 6.9
+  },
+  {
+    "id": 30,
+    "nome": "Água Sem Gás",
+    "preco": 6.9
+  },
+  {
+    "id": 31,
+    "nome": "Água de Coco",
+    "preco": 10.0
+  },
+  {
+    "id": 32,
+    "nome": "Ancho 400g",
+    "preco": 129.0
+  },
+  {
+    "id": 33,
+    "nome": "Ancho 800g",
+    "preco": 209.0
+  },
+  {
+    "id": 34,
+    "nome": "Arroz Biro Biro",
+    "preco": 14.0
+  },
+  {
+    "id": 35,
+    "nome": "Arroz Branco",
+    "preco": 12.0
+  },
+  {
+    "id": 36,
+    "nome": "Austin Texas Sandwich",
+    "preco": 58.0
+  },
+  {
+    "id": 37,
+    "nome": "Banoffee",
+    "preco": 34.0
+  },
+  {
+    "id": 38,
+    "nome": "Batata Frita Cheddar e Bacon",
+    "preco": 54.0
+  },
+  {
+    "id": 39,
+    "nome": "Batata Frita Chips",
+    "preco": 11.0
+  },
+  {
+    "id": 40,
+    "nome": "Batata Frita Palito",
+    "preco": 14.0
+  },
+  {
+    "id": 41,
+    "nome": "Bolinho de Abóbora Cabotiá",
+    "preco": 59.0
+  },
+  {
+    "id": 42,
+    "nome": "Bolinho de Arroz",
+    "preco": 52.0
+  },
+  {
+    "id": 43,
+    "nome": "Bolinho de Costela",
+    "preco": 69.0
+  },
+  {
+    "id": 44,
+    "nome": "Brownie",
+    "preco": 32.0
+  },
+  {
+    "id": 45,
+    "nome": "Bruschetta Parma",
+    "preco": 56.0
+  },
+  {
+    "id": 46,
+    "nome": "Bruschetta Tomate",
+    "preco": 42.0
+  },
+  {
+    "id": 47,
+    "nome": "Ceviche Texas",
+    "preco": 68.0
+  },
+  {
+    "id": 48,
+    "nome": "Chapa Mista Texas",
+    "preco": 129.0
+  },
+  {
+    "id": 49,
+    "nome": "Chorizo 400g",
+    "preco": 119.0
+  },
+  {
+    "id": 50,
+    "nome": "Chorizo 800g",
+    "preco": 209.0
+  },
+  {
+    "id": 51,
+    "nome": "Cupim 400g",
+    "preco": 129.0
+  },
+  {
+    "id": 52,
+    "nome": "Cupim 800g",
+    "preco": 209.0
+  },
+  {
+    "id": 53,
+    "nome": "Dallas Burguer",
+    "preco": 52.0
+  },
+  {
+    "id": 54,
+    "nome": "El Passo Burger",
+    "preco": 48.0
+  },
+  {
+    "id": 55,
+    "nome": "Feijão Tropeiro",
+    "preco": 16.0
+  },
+  {
+    "id": 56,
+    "nome": "Feijão de Caldo",
+    "preco": 12.0
+  },
+  {
+    "id": 57,
+    "nome": "Fettuccine Alfredo com Camarões",
+    "preco": 96.0
+  },
+  {
+    "id": 58,
+    "nome": "Fettuccine ao Molho Pomodoro (Kids)",
+    "preco": 36.0
+  },
+  {
+    "id": 59,
+    "nome": "Filé Mignon com Risoto",
+    "preco": 89.0
+  },
+  {
+    "id": 60,
+    "nome": "Filé Mignon à Gorgonzola",
+    "preco": 96.0
+  },
+  {
+    "id": 61,
+    "nome": "Filézinho do Texas (Kids)",
+    "preco": 46.0
+  },
+  {
+    "id": 62,
+    "nome": "Fish & Chips",
+    "preco": 76.0
+  },
+  {
+    "id": 63,
+    "nome": "Fraldinha Especial 400g",
+    "preco": 119.0
+  },
+  {
+    "id": 64,
+    "nome": "Frango a Passarinho",
+    "preco": 76.0
+  },
+  {
+    "id": 65,
+    "nome": "French Toast Nutella",
+    "preco": 42.0
+  },
+  {
+    "id": 66,
+    "nome": "Linguiça Artesanal",
+    "preco": 76.0
+  },
+  {
+    "id": 67,
+    "nome": "Maia Texas 54",
+    "preco": 59.0
+  },
+  {
+    "id": 68,
+    "nome": "Mini Hambúrgueres (6 un)",
+    "preco": 82.0
+  },
+  {
+    "id": 69,
+    "nome": "Mini Salada Caesar (extra)",
+    "preco": 8.0
+  },
+  {
+    "id": 70,
+    "nome": "Parmegiana a Palito",
+    "preco": 104.0
+  },
+  {
+    "id": 71,
+    "nome": "Parmegiana de Filé Mignon (1 pessoa)",
+    "preco": 79.0
+  },
+  {
+    "id": 72,
+    "nome": "Parmegiana de Filé Mignon (2 pessoas)",
+    "preco": 149.0
+  },
+  {
+    "id": 73,
+    "nome": "Pastéis Especiais de Cupim (10 un)",
+    "preco": 69.0
+  },
+  {
+    "id": 74,
+    "nome": "Peixe Grelhado",
+    "preco": 69.0
+  },
+  {
+    "id": 75,
+    "nome": "Picanha 400g",
+    "preco": 149.0
+  },
+  {
+    "id": 76,
+    "nome": "Picanha 800g",
+    "preco": 229.0
+  },
+  {
+    "id": 77,
+    "nome": "Queijo Trança (250g)",
+    "preco": 69.0
+  },
+  {
+    "id": 78,
+    "nome": "Salada Summer",
+    "preco": 45.0
+  },
+  {
+    "id": 79,
+    "nome": "Salada Texas",
+    "preco": 45.0
+  },
+  {
+    "id": 80,
+    "nome": "Taça de Cenouras",
+    "preco": 27.0
+  },
+  {
+    "id": 81,
+    "nome": "Torresmo Crocante",
+    "preco": 69.0
+  },
+  {
+    "id": 82,
+    "nome": "Tábua de Queijos e Embutidos",
+    "preco": 96.0
+  },
+  {
+    "id": 83,
+    "nome": "Absolut Vanilla",
+    "preco": 259.0
+  },
+  {
+    "id": 84,
+    "nome": "Aperol Spritz",
+    "preco": 32.0
+  },
+  {
+    "id": 85,
+    "nome": "Bananinha",
+    "preco": 170.0
+  },
+  {
+    "id": 86,
+    "nome": "Blizzard",
+    "preco": 34.0
+  },
+  {
+    "id": 87,
+    "nome": "Cachaça Carucuípe Bálsamo",
+    "preco": 190.0
+  },
+  {
+    "id": 88,
+    "nome": "Cachaça Carucuípe Extra",
+    "preco": 490.0
+  },
+  {
+    "id": 89,
+    "nome": "Cachaça Carucuípe Ouro",
+    "preco": 190.0
+  },
+  {
+    "id": 90,
+    "nome": "Cachaça Carucuípe Umburana",
+    "preco": 190.0
+  },
+  {
+    "id": 91,
+    "nome": "Café Expresso",
+    "preco": 5.9
+  },
+  {
+    "id": 92,
+    "nome": "Caipirinha Tradicional",
+    "preco": 30.0
+  },
+  {
+    "id": 93,
+    "nome": "Caipirinha de Abacaxi",
+    "preco": 32.0
+  },
+  {
+    "id": 94,
+    "nome": "Caipirinha de Kiwi",
+    "preco": 32.0
+  },
+  {
+    "id": 95,
+    "nome": "Caipirinha de Maracujá",
+    "preco": 32.0
+  },
+  {
+    "id": 96,
+    "nome": "Caipirinha de Morango",
+    "preco": 32.0
+  },
+  {
+    "id": 97,
+    "nome": "Caipirinha de Pitaya",
+    "preco": 35.0
+  },
+  {
+    "id": 98,
+    "nome": "Caipivodca Abacaxi (Importado)",
+    "preco": 35.0
+  },
+  {
+    "id": 99,
+    "nome": "Caipivodca Abacaxi (Nacional)",
+    "preco": 33.0
+  },
+  {
+    "id": 100,
+    "nome": "Caipivodca Kiwi (Importado)",
+    "preco": 35.0
+  },
+  {
+    "id": 101,
+    "nome": "Caipivodca Kiwi (Nacional)",
+    "preco": 33.0
+  },
+  {
+    "id": 102,
+    "nome": "Caipivodca Maracujá (Importado)",
+    "preco": 35.0
+  },
+  {
+    "id": 103,
+    "nome": "Caipivodca Maracujá (Nacional)",
+    "preco": 33.0
+  },
+  {
+    "id": 104,
+    "nome": "Caipivodca Morango (Importado)",
+    "preco": 35.0
+  },
+  {
+    "id": 105,
+    "nome": "Caipivodca Morango (Nacional)",
+    "preco": 33.0
+  },
+  {
+    "id": 106,
+    "nome": "Caipivodca Pitaya (Importado)",
+    "preco": 37.0
+  },
+  {
+    "id": 107,
+    "nome": "Caipivodca Pitaya (Nacional)",
+    "preco": 35.0
+  },
+  {
+    "id": 108,
+    "nome": "Caipivodca Tradicional (Importado)",
+    "preco": 35.0
+  },
+  {
+    "id": 109,
+    "nome": "Caipivodca Tradicional (Nacional)",
+    "preco": 33.0
+  },
+  {
+    "id": 110,
+    "nome": "Campari Garrafa 998ml",
+    "preco": 149.0
+  },
+  {
+    "id": 111,
+    "nome": "Campari Spritz",
+    "preco": 32.0
+  },
+  {
+    "id": 112,
+    "nome": "Chandon",
+    "preco": 189.0
+  },
+  {
+    "id": 113,
+    "nome": "Combo Absolut",
+    "preco": 320.0
+  },
+  {
+    "id": 114,
+    "nome": "Combo Absolut Elyx",
+    "preco": 360.0
+  },
+  {
+    "id": 115,
+    "nome": "Combo Beefeater",
+    "preco": 360.0
+  },
+  {
+    "id": 116,
+    "nome": "Combo Black Label",
+    "preco": 450.0
+  },
+  {
+    "id": 117,
+    "nome": "Combo Buchanan's",
+    "preco": 460.0
+  },
+  {
+    "id": 118,
+    "nome": "Combo Chivas",
+    "preco": 410.0
+  },
+  {
+    "id": 119,
+    "nome": "Combo Ciroc",
+    "preco": 419.0
+  },
+  {
+    "id": 120,
+    "nome": "Combo Gin Texas 54",
+    "preco": 250.0
+  },
+  {
+    "id": 121,
+    "nome": "Gin Texas 54 + Copo Térmico",
+    "preco": 310.0
+  },
+  {
+    "id": 122,
+    "nome": "Combo Gold Label",
+    "preco": 640.0
+  },
+  {
+    "id": 123,
+    "nome": "Combo Grey Goose",
+    "preco": 440.0
+  },
+  {
+    "id": 124,
+    "nome": "Combo Jack Daniel's",
+    "preco": 410.0
+  },
+  {
+    "id": 125,
+    "nome": "Combo Jack Daniel's Honey",
+    "preco": 420.0
+  },
+  {
+    "id": 126,
+    "nome": "Combo Old Parr",
+    "preco": 410.0
+  },
+  {
+    "id": 127,
+    "nome": "Combo Red Label",
+    "preco": 290.0
+  },
+  {
+    "id": 128,
+    "nome": "Combo Tanqueray",
+    "preco": 360.0
+  },
+  {
+    "id": 129,
+    "nome": "Cosmopolitan",
+    "preco": 34.0
+  },
+  {
+    "id": 130,
+    "nome": "Cozumel",
+    "preco": 7.5
+  },
+  {
+    "id": 131,
+    "nome": "Crepúsculo",
+    "preco": 33.0
+  },
+  {
+    "id": 132,
+    "nome": "Daiquiri",
+    "preco": 30.0
+  },
+  {
+    "id": 133,
+    "nome": "Dose Absolut",
+    "preco": 23.0
+  },
+  {
+    "id": 134,
+    "nome": "Dose Aperol",
+    "preco": 16.0
+  },
+  {
+    "id": 135,
+    "nome": "Dose Bananinha",
+    "preco": 12.0
+  },
+  {
+    "id": 136,
+    "nome": "Dose Black Label",
+    "preco": 31.0
+  },
+  {
+    "id": 137,
+    "nome": "Dose Cachaça Branca",
+    "preco": 9.0
+  },
+  {
+    "id": 138,
+    "nome": "Dose Cachaça Carvalho",
+    "preco": 14.0
+  },
+  {
+    "id": 139,
+    "nome": "Dose Campari",
+    "preco": 20.0
+  },
+  {
+    "id": 140,
+    "nome": "Dose Gin Tanqueray",
+    "preco": 25.0
+  },
+  {
+    "id": 141,
+    "nome": "Dose Gin Texas 54",
+    "preco": 19.0
+  },
+  {
+    "id": 142,
+    "nome": "Dose Jack Daniel's",
+    "preco": 28.0
+  },
+  {
+    "id": 143,
+    "nome": "Dose Jack Daniel's Honey",
+    "preco": 30.0
+  },
+  {
+    "id": 144,
+    "nome": "Dose Leche Loco Licor",
+    "preco": 16.0
+  },
+  {
+    "id": 145,
+    "nome": "Dose Licor 43",
+    "preco": 25.0
+  },
+  {
+    "id": 146,
+    "nome": "Dose Old Parr",
+    "preco": 28.0
+  },
+  {
+    "id": 147,
+    "nome": "Dose Red Label",
+    "preco": 20.0
+  },
+  {
+    "id": 148,
+    "nome": "Dose Tequila",
+    "preco": 22.0
+  },
+  {
+    "id": 149,
+    "nome": "Dry Martini",
+    "preco": 32.0
+  },
+  {
+    "id": 150,
+    "nome": "Enzoni",
+    "preco": 35.0
+  },
+  {
+    "id": 151,
+    "nome": "Gelo de Coco",
+    "preco": 4.9
+  },
+  {
+    "id": 152,
+    "nome": "Gelo de Laranja",
+    "preco": 6.0
+  },
+  {
+    "id": 153,
+    "nome": "Gin Beefeater",
+    "preco": 310.0
+  },
+  {
+    "id": 154,
+    "nome": "Gin Bombay",
+    "preco": 299.0
+  },
+  {
+    "id": 155,
+    "nome": "Gin Bulldog",
+    "preco": 310.0
+  },
+  {
+    "id": 156,
+    "nome": "Gin Hendricks",
+    "preco": 370.0
+  },
+  {
+    "id": 157,
+    "nome": "Gin Kiwi (Importado)",
+    "preco": 38.0
+  },
+  {
+    "id": 158,
+    "nome": "Gin Kiwi (Nacional)",
+    "preco": 34.0
+  },
+  {
+    "id": 159,
+    "nome": "Gin Meia Sete Fit (Importado)",
+    "preco": 40.0
+  },
+  {
+    "id": 160,
+    "nome": "Gin Meia Sete Fit (Nacional)",
+    "preco": 36.0
+  },
+  {
+    "id": 161,
+    "nome": "Gin Melancita (Importado)",
+    "preco": 40.0
+  },
+  {
+    "id": 162,
+    "nome": "Gin Melancita (Nacional)",
+    "preco": 36.0
+  },
+  {
+    "id": 163,
+    "nome": "Gin Morango (Importado)",
+    "preco": 38.0
+  },
+  {
+    "id": 164,
+    "nome": "Gin Morango (Nacional)",
+    "preco": 34.0
+  },
+  {
+    "id": 165,
+    "nome": "Gin Pitaya (Importado)",
+    "preco": 42.0
+  },
+  {
+    "id": 166,
+    "nome": "Gin Pitaya (Nacional)",
+    "preco": 38.0
+  },
+  {
+    "id": 167,
+    "nome": "Gin Tangerina (Importado)",
+    "preco": 36.0
+  },
+  {
+    "id": 168,
+    "nome": "Gin Tangerina (Nacional)",
+    "preco": 32.0
+  },
+  {
+    "id": 169,
+    "nome": "Gin Tanqueray",
+    "preco": 299.0
+  },
+  {
+    "id": 170,
+    "nome": "Gin Texas 54",
+    "preco": 199.0
+  },
+  {
+    "id": 171,
+    "nome": "Gin Tropical (Importado)",
+    "preco": 40.0
+  },
+  {
+    "id": 172,
+    "nome": "Gin Tropical (Nacional)",
+    "preco": 36.0
+  },
+  {
+    "id": 173,
+    "nome": "Gin Tônica (Importado)",
+    "preco": 37.0
+  },
+  {
+    "id": 174,
+    "nome": "Gin Tônica (Nacional)",
+    "preco": 33.0
+  },
+  {
+    "id": 175,
+    "nome": "Gin Violeta (Importado)",
+    "preco": 42.0
+  },
+  {
+    "id": 176,
+    "nome": "Gin da Barbie Texas 54 (Importado)",
+    "preco": 43.0
+  },
+  {
+    "id": 177,
+    "nome": "Jägermeister",
+    "preco": 290.0
+  },
+  {
+    "id": 178,
+    "nome": "Leche Loco Licor",
+    "preco": 169.0
+  },
+  {
+    "id": 179,
+    "nome": "Licor 43",
+    "preco": 299.0
+  },
+  {
+    "id": 180,
+    "nome": "Licor 43 Chocolate",
+    "preco": 320.0
+  },
+  {
+    "id": 181,
+    "nome": "Limonada Suíça (Copo 390ml)",
+    "preco": 16.9
+  },
+  {
+    "id": 182,
+    "nome": "Limonada Suíça (Jarra 1,2L)",
+    "preco": 49.9
+  },
+  {
+    "id": 183,
+    "nome": "Macallan Quest",
+    "preco": 1199.0
+  },
+  {
+    "id": 184,
+    "nome": "Maiden Blush",
+    "preco": 0.0
+  },
+  {
+    "id": 185,
+    "nome": "(Licor de laranja), Suco de Limão, xarope de Grenadine, suco de maracujá.",
+    "preco": 0.0
+  },
+  {
+    "id": 186,
+    "nome": "Man of War",
+    "preco": 35.0
+  },
+  {
+    "id": 187,
+    "nome": "Margarita",
+    "preco": 32.0
+  },
+  {
+    "id": 188,
+    "nome": "Mojito Abacaxi",
+    "preco": 30.0
+  },
+  {
+    "id": 189,
+    "nome": "Mojito Morango",
+    "preco": 30.0
+  },
+  {
+    "id": 190,
+    "nome": "Mojito Tradicional",
+    "preco": 30.0
+  },
+  {
+    "id": 191,
+    "nome": "Moscow Mule",
+    "preco": 34.0
+  },
+  {
+    "id": 192,
+    "nome": "Negroni",
+    "preco": 34.0
+  },
+  {
+    "id": 193,
+    "nome": "Old Fashioned",
+    "preco": 34.0
+  },
+  {
+    "id": 194,
+    "nome": "Piña Colada",
+    "preco": 32.0
+  },
+  {
+    "id": 195,
+    "nome": "Rosé Piscine",
+    "preco": 180.0
+  },
+  {
+    "id": 196,
+    "nome": "Soda Italiana",
+    "preco": 17.9
+  },
+  {
+    "id": 197,
+    "nome": "Suco Abacaxi (Copo 390ml)",
+    "preco": 12.9
+  },
+  {
+    "id": 198,
+    "nome": "Suco Abacaxi (Jarra 1,2L)",
+    "preco": 38.9
+  },
+  {
+    "id": 199,
+    "nome": "Suco Abacaxi com Hortelã (Copo 390ml)",
+    "preco": 12.9
+  },
+  {
+    "id": 200,
+    "nome": "Suco Abacaxi com Hortelã (Jarra 1,2L)",
+    "preco": 38.9
+  },
+  {
+    "id": 201,
+    "nome": "Suco Acerola (Copo 390ml)",
+    "preco": 12.9
+  },
+  {
+    "id": 202,
+    "nome": "Suco Acerola (Jarra 1,2L)",
+    "preco": 38.9
+  },
+  {
+    "id": 203,
+    "nome": "Suco Del Valle",
+    "preco": 7.0
+  },
+  {
+    "id": 204,
+    "nome": "Suco Limão (Copo 390ml)",
+    "preco": 12.9
+  },
+  {
+    "id": 205,
+    "nome": "Suco Limão (Jarra 1,2L)",
+    "preco": 38.9
+  },
+  {
+    "id": 206,
+    "nome": "Suco Maracujá (Copo 390ml)",
+    "preco": 12.9
+  },
+  {
+    "id": 207,
+    "nome": "Suco Maracujá (Jarra 1,2L)",
+    "preco": 38.9
+  },
+  {
+    "id": 208,
+    "nome": "Suco Morango (Copo 390ml)",
+    "preco": 12.9
+  },
+  {
+    "id": 209,
+    "nome": "Suco Morango (Jarra 1,2L)",
+    "preco": 38.9
+  },
+  {
+    "id": 210,
+    "nome": "Suco Morango com Laranja (Copo 390ml)",
+    "preco": 12.9
+  },
+  {
+    "id": 211,
+    "nome": "Suco Morango com Laranja (Jarra 1,2L)",
+    "preco": 38.9
+  },
+  {
+    "id": 212,
+    "nome": "Suco de Laranja (Copo 390ml)",
+    "preco": 16.9
+  },
+  {
+    "id": 213,
+    "nome": "Suco de Laranja (Jarra 1,2L)",
+    "preco": 49.9
+  },
+  {
+    "id": 214,
+    "nome": "Tequila José Cuervo",
+    "preco": 290.0
+  },
+  {
+    "id": 215,
+    "nome": "Vodka & Red Bull (Importada)",
+    "preco": 42.0
+  },
+  {
+    "id": 216,
+    "nome": "Vodka & Red Bull (Nacional)",
+    "preco": 38.0
+  },
+  {
+    "id": 217,
+    "nome": "Vodka Absolut",
+    "preco": 259.0
+  },
+  {
+    "id": 218,
+    "nome": "Vodka Absolut Elyx",
+    "preco": 300.0
+  },
+  {
+    "id": 219,
+    "nome": "Vodka Ciroc",
+    "preco": 359.0
+  },
+  {
+    "id": 220,
+    "nome": "Vodka Grey Goose",
+    "preco": 379.0
+  },
+  {
+    "id": 221,
+    "nome": "Whisky Black Label",
+    "preco": 390.0
+  },
+  {
+    "id": 222,
+    "nome": "Whisky Blue Label",
+    "preco": 1550.0
+  },
+  {
+    "id": 223,
+    "nome": "Whisky Buchanan's",
+    "preco": 390.0
+  },
+  {
+    "id": 224,
+    "nome": "Whisky Chivas",
+    "preco": 350.0
+  },
+  {
+    "id": 225,
+    "nome": "Whisky Double Black",
+    "preco": 460.0
+  },
+  {
+    "id": 226,
+    "nome": "Whisky Gold Label",
+    "preco": 570.0
+  },
+  {
+    "id": 227,
+    "nome": "Whisky Jack Daniel's",
+    "preco": 350.0
+  },
+  {
+    "id": 228,
+    "nome": "Whisky Jack Daniel's Honey",
+    "preco": 360.0
+  },
+  {
+    "id": 229,
+    "nome": "Whisky Old Parr (garrafa)",
+    "preco": 350.0
+  },
+  {
+    "id": 230,
+    "nome": "Whisky Red Label",
+    "preco": 230.0
+  },
+  {
+    "id": 231,
+    "nome": "Whisky Royal Salute",
+    "preco": 1550.0
+  },
+  {
+    "id": 232,
+    "nome": "Whisky Sour",
+    "preco": 35.0
+  }
+]

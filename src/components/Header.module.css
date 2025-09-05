@@ -1,0 +1,23 @@
+.header {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.inputGroup label {
+  font-size: 0.8em;
+  color: #555;
+}
+
+.inputGroup input {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

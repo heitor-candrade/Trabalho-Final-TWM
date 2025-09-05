@@ -1,0 +1,29 @@
+/* src/App.css */
+/* ... (estilos de body, etc.) */
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #e9ecef; /* Cor de fundo geral */
+}
+
+.main-content {
+  display: flex;
+  flex-grow: 1;
+  padding: 20px;
+  gap: 20px;
+  overflow: hidden; 
+}
+
+.left-panel {
+  flex: 2;
+}
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ... (estilos dos modais, botões, etc.) */

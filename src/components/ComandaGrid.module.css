@@ -1,0 +1,29 @@
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 colunas */
+  gap: 15px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.comandaButton {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.comandaButton:hover {
+  transform: scale(1.05);
+}
+
+.comandaButton.selected {
+  background-color: #ffc107; /* Cor diferente para o botão selecionado */
+  color: black;
+}
